@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Himanshi Gautam | Resume</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#eef2f7;--card:#fff;--text:#24324a;--head:#14284b;--accent:#3b6ea8;--soft:#dbe8f6;--line:#d5deea;color-scheme:light}
+:root.dark{--bg:#0d1626;--card:#16233a;--text:#d3ddec;--head:#f1f6ff;--accent:#8cbcf0;--soft:#213a5e;--line:#2b3d5c;color-scheme:dark}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{font:16px/1.7 Inter,system-ui,sans-serif;background:var(--bg);color:var(--text);overflow-wrap:anywhere}
+h1,h2,h3{font-family:Poppins,system-ui,sans-serif;color:var(--head);line-height:1.25}
+h2{font-size:1.3rem;margin-bottom:12px}
+header{position:sticky;top:0;z-index:5;background:var(--card);border-bottom:1px solid var(--line)}
+nav,main,footer{max-width:960px;margin:auto;padding:12px 20px}
+nav{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.brand{margin-right:auto;font:700 1.1rem Poppins,sans-serif;color:var(--head);text-decoration:none}
+#links{display:flex;gap:18px;list-style:none}
+#links a{color:var(--text);text-decoration:none}
+#links a:hover{color:var(--accent)}
+button{font:600 .85rem Inter,sans-serif;background:var(--soft);color:var(--head);border:0;border-radius:8px;padding:8px 12px;cursor:pointer}
+button:focus-visible,a:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+#menu{display:none}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:26px;box-shadow:0 8px 24px rgba(20,40,75,.07)}
+.hero{background:#14284b;color:#dbe8f6;border:0;margin:12px 0 20px;padding:40px 30px}
+.hero h1{color:#fff;font-size:clamp(2rem,7vw,3.4rem)}
+.contact{display:flex;flex-wrap:wrap;gap:12px 32px;margin-top:20px}
+.contact button{margin-left:8px;padding:4px 10px;background:#dbe8f6;color:#14284b}
+.contact a{color:#fff}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.wide{grid-column:1/-1}
+ul.list{padding-left:20px}
+li::marker{color:var(--accent)}
+.score{display:inline-block;background:var(--soft);color:var(--head);border-radius:8px;padding:2px 12px;font-weight:600;margin-top:8px}
+.reveal{opacity:0;transform:translateY(18px);transition:.5s}
+.reveal.show{opacity:1;transform:none}
+footer{text-align:center;font-size:.85rem}
+#toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%);background:var(--head);color:var(--card);padding:10px 20px;border-radius:30px;opacity:0;pointer-events:none;transition:opacity .3s;z-index:9}
+#toast.show{opacity:1}
+@media(max-width:700px){
+ #menu{display:block}
+ #links{display:none;order:5;width:100%;flex-direction:column;gap:8px}
+ #links.open{display:flex}
+ .grid{grid-template-columns:minmax(0,1fr)}
+ .brand{width:100%}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}}
+@page{size:A4;margin:12mm}
+@media print{
+ :root,:root.dark{--bg:#fff;--card:#fff;--text:#111;--head:#14284b;--soft:#eee;--line:#ccc;color-scheme:light}
+ header,footer,#toast,.contact button{display:none}
+ body{font-size:11pt;line-height:1.45}
+ main{padding:0}
+ .card{box-shadow:none;padding:12px 16px;break-inside:avoid}
+ .hero{background:#fff;color:#111;margin:0 0 10px;border-bottom:3px solid #14284b;border-radius:0}
+ .hero h1,.contact a{color:#14284b}
+ .grid{grid-template-columns:1fr 1fr;gap:10px}
+ .reveal{opacity:1;transform:none;transition:none}
+}
+</style>
+</head>
+<body>
+<header>
+ <nav>
+  <a class="brand" href="#home">Himanshi Gautam</a>
+  <button id="menu" aria-expanded="false" aria-controls="links" aria-label="Menu">☰</button>
+  <ul id="links">
+   <li><a href="#about">About</a></li>
+   <li><a href="#education">Education</a></li>
+   <li><a href="#skills">Skills</a></li>
+   <li><a href="#references">References</a></li>
+  </ul>
+  <button id="theme">Dark mode</button>
+  <button id="print">Print / Save as PDF</button>
+ </nav>
+</header>
+
+<main>
+ <section id="home" class="card hero">
+  <h1>Himanshi Gautam</h1>
+  <p>Motivated fresher from Barnala, Punjab, ready to begin a professional career.</p>
+  <div class="contact">
+   <span>Phone: <a href="tel:7877797979">7877797979</a><button data-copy="7877797979">Copy</button></span>
+   <!-- Replace [Insert Your Email Address] in both places below -->
+   <span>Email: <span>[Insert Your Email Address]</span><button data-copy="[Insert Your Email Address]">Copy</button></span>
+  </div>
+ </section>
+
+ <div class="grid">
+  <section id="about" class="card wide">
+   <h2>Objective</h2>
+   <p>A motivated and enthusiastic fresher seeking an opportunity to begin a professional career. Eager to learn new skills, take on responsibilities, and contribute positively to an organization. Possesses a positive attitude, willingness to learn, and commitment to personal and professional growth.</p>
+  </section>
+  <section class="card">
+   <h2>Profile summary</h2>
+   <ul class="list">
+    <li>Recently completed Senior Secondary education.</li>
+    <li>Eager to gain practical knowledge and professional experience.</li>
+    <li>Quick learner with a positive and responsible attitude.</li>
+   </ul>
+  </section>
+  <section id="education" class="card">
+   <h2>Education</h2>
+   <h3>Class 12th (Senior Secondary)</h3>
+   <p>Govt. S.S.S. School, Barnala, Punjab<br>Session: 2025–26</p>
+   <span class="score">Score: 82%</span>
+  </section>
+  <section id="skills" class="card">
+   <h2>Communication skills</h2>
+   <ul class="list">
+    <li>Good verbal and written communication skills.</li>
+    <li>Ability to communicate confidently.</li>
+    <li>Strong listening and teamwork skills.</li>
+   </ul>
+  </section>
+  <section class="card">
+   <h2>Leadership and soft skills</h2>
+   <ul class="list">
+    <li>Ability to work independently and in a team.</li>
+    <li>Responsible and hardworking.</li>
+    <li>Good time management and problem-solving skills.</li>
+   </ul>
+  </section>
+  <section id="references" class="card wide">
+   <h2>References</h2>
+   <p>Available upon request.</p>
+  </section>
+ </div>
+</main>
+<footer>Himanshi Gautam, Barnala, Punjab</footer>
+<div id="toast" role="status"></div>
+
+<script>
+const $ = s => document.querySelector(s);
+const root = document.documentElement;
+
+// Theme (remembered when the browser allows it)
+function setTheme(dark) {
+  root.classList.toggle('dark', dark);
+  $('#theme').textContent = dark ? 'Light mode' : 'Dark mode';
+}
+let saved;
+try { saved = localStorage.getItem('theme'); } catch (e) {}
+setTheme(saved ? saved === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches);
+$('#theme').onclick = () => {
+  const dark = !root.classList.contains('dark');
+  setTheme(dark);
+  try { localStorage.setItem('theme', dark ? 'dark' : 'light'); } catch (e) {}
+};
+
+// Mobile menu
+function setMenu(open) {
+  $('#links').classList.toggle('open', open);
+  $('#menu').setAttribute('aria-expanded', open);
+}
+$('#menu').onclick = () => setMenu(!$('#links').classList.contains('open'));
+$('#links').onclick = e => { if (e.target.tagName === 'A') setMenu(false); };
+
+$('#print').onclick = () => window.print();
+
+// Copy to clipboard with toast
+let timer;
+function toast(msg) {
+  $('#toast').textContent = msg;
+  $('#toast').classList.add('show');
+  clearTimeout(timer);
+  timer = setTimeout(() => $('#toast').classList.remove('show'), 1800);
+}
+function oldCopy(text) {
+  const t = document.createElement('textarea');
+  t.value = text;
+  document.body.appendChild(t);
+  t.select();
+  const ok = document.execCommand('copy');
+  t.remove();
+  return ok;
+}
+document.querySelectorAll('[data-copy]').forEach(b => b.onclick = async () => {
+  const text = b.dataset.copy;
+  if (text.startsWith('[')) return toast('Add your email address first');
+  try { await navigator.clipboard.writeText(text); toast('Copied!'); }
+  catch (e) { toast(oldCopy(text) ? 'Copied!' : 'Could not copy'); }
+});
+
+// Scroll reveal
+if ('IntersectionObserver' in window) {
+  const io = new IntersectionObserver(entries => entries.forEach(en => {
+    if (en.isIntersecting) { en.target.classList.add('show'); io.unobserve(en.target); }
+  }), { threshold: 0.1 });
+  document.querySelectorAll('.grid .card').forEach(el => { el.classList.add('reveal'); io.observe(el); });
+}
+</script>
+</body>
+</html>
